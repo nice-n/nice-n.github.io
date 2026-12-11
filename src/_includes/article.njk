@@ -7,3 +7,8 @@ layout: base.njk
   <div class="prose">{{ content | safe }}</div>
   <div class="article-end">— 感谢阅读 —</div>
 </article>
+{% if 'language-mermaid' in content %}
+<link rel="stylesheet" href="/assets/mermaid-diagrams.css">
+<script src="/assets/mermaid.min.js" defer></script>
+<script src="/assets/mermaid-diagrams.js" defer></script>
+{% endif %}
