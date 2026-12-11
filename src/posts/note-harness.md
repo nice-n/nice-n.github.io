@@ -1,7 +1,7 @@
 ---
 title: NOTE Harness
 date: 2026-12-11
-category: 学习记录
+category: AI 辅助研发
 description: Note 项目的 AI Harness 工程建设，涵盖项目上下文、专项 Skills、架构校验、CI 验证与问题诊断。
 keywords: [Harness, Note, Agent, Skills, AST, CI]
 ---

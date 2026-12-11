@@ -1,7 +1,7 @@
 ---
 title: NOTE DeepHarness 使用指南
 date: 2026-12-11
-category: 学习记录
+category: AI 辅助研发
 description: Note 业务使用 DeepHarness 的工作流程，涵盖 Jira 触发、Agent 分析与实施、MR 交付、人工验收及 WISE 知识复盘。
 keywords: [DeepHarness, Note, Agent, Jira, MR, WISE]
 ---
