@@ -1,0 +1,15 @@
+.mermaid-diagram {
+  overflow-x: auto;
+  margin: 26px 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fff;
+  color: #252c28;
+}
+.mermaid-diagram svg {
+  display: block;
+  max-width: none !important;
+  height: auto;
+  margin: auto;
+}
