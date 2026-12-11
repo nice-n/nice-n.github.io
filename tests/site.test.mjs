@@ -45,7 +45,7 @@ test('RSS 与站点地图包含所有文章链接', () => {
   assert.equal([...feed.matchAll(/<item>/g)].length, posts.length);
   assert.match(feed, /https:\/\/nice-n.github.io\/posts\/hello-world\//);
   const sitemap = readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
-  assert.equal([...sitemap.matchAll(/<url>/g)].length, posts.length + 4);
+  assert.equal([...sitemap.matchAll(/<url>/g)].length, posts.length + 6);
 });
 
 test('JavaScript 笔记正常显示，缺失图片使用占位说明且未泄露本地路径', () => {
