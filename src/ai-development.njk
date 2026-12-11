@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: AI 辅助研发
+description: 集中整理 AI 辅助需求分析、开发、验证与工程实践的相关笔记。
+permalink: /ai-development/
+---
+<section class="page-intro"><div class="eyebrow">专题</div><h1>AI 辅助研发</h1><p>{{ description }}</p><a class="back" href="/">← 回到手记</a></section>
+{% set aiArticles = [] %}
+{% for post in collections.articles %}
+  {% if post.data.category == title %}{% set aiArticles = aiArticles.concat([post]) %}{% endif %}
+{% endfor %}
+{% if aiArticles | length %}
+<div class="cards">
+{% for post in aiArticles %}
+  <article class="card">
+    <div class="card-meta"><span>{{ post.data.category }}</span><time datetime="{{ post.date | isoDate }}">{{ post.date | dateLabel }}</time></div>
+    <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+    <p>{{ post.data.description }}</p>
+    <div class="card-bottom"><span>{{ post.templateContent | reading }} 分钟阅读</span><a href="{{ post.url }}" aria-label="阅读全文：{{ post.data.title }}">继续读 <span aria-hidden="true">↗</span></a></div>
+  </article>
+{% endfor %}
+</div>
+{% else %}
+<p class="empty">这个专题还没有笔记，后续将在这里持续整理。</p>
+{% endif %}

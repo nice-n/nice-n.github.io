@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: ENB 与跨端文件互通
+description: 集中整理 ENB 格式、文件导入导出与跨端互通的相关笔记。
+permalink: /enb/
+---
+<section class="page-intro"><div class="eyebrow">专题</div><h1>ENB 与跨端文件互通</h1><p>{{ description }}</p><a class="back" href="/">← 回到手记</a></section>
+{% set enbArticles = [] %}
+{% for post in collections.articles %}
+  {% if post.data.category == title %}{% set enbArticles = enbArticles.concat([post]) %}{% endif %}
+{% endfor %}
+{% if enbArticles | length %}
+<div class="cards">
+{% for post in enbArticles %}
+  <article class="card">
+    <div class="card-meta"><span>{{ post.data.category }}</span><time datetime="{{ post.date | isoDate }}">{{ post.date | dateLabel }}</time></div>
+    <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+    <p>{{ post.data.description }}</p>
+    <div class="card-bottom"><span>{{ post.templateContent | reading }} 分钟阅读</span><a href="{{ post.url }}" aria-label="阅读全文：{{ post.data.title }}">继续读 <span aria-hidden="true">↗</span></a></div>
+  </article>
+{% endfor %}
+</div>
+{% else %}
+<p class="empty">这个专题还没有笔记，后续将在这里持续整理。</p>
+{% endif %}
