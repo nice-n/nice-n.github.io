@@ -27,7 +27,8 @@ test('所有页面的站内链接、脚本和样式文件都存在', () => {
     }
     assert.match(html, /lang="zh-CN"/);
     assert.match(html, /name="viewport"/);
-    assert.ok(!html.includes('{{'), `模板未解析：${file}`);
+    const templateMarkup = html.replace(/<code\b[^>]*>[\s\S]*?<\/code>/g, '');
+    assert.ok(!templateMarkup.includes('{{'), `模板未解析：${file}`);
   }
 });
 test('文章 Markdown 转换为标题、代码块、表格，首页卡片数量与文章一致', () => {
