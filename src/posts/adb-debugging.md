@@ -6,8 +6,6 @@ description: Mac 连接安卓大屏的 ADB 调试笔记，涵盖应用安装、W
 keywords: [ADB, Android, Mac, WebView, 日志, 性能调试]
 ---
 
-原文：[ADB调试](https://cvte.feishu.cn/wiki/DrEyw0yeri7yT8kcR10craR1nah)
-
 ADB（Android Debug Bridge）用于连接安卓设备、安装应用和排查运行问题。本文以 Mac 和安卓大屏为例。
 
 本文以 Mac 终端为例。示例设备地址为 `172.25.116.60:5555`；尖括号内容须替换为实际值，不保留尖括号。`<设备标识>` 取自 `adb devices -l`，可为 USB 序列号或 IP:端口；`<应用包名>` 不是 APK 文件名。文件路径使用完整路径，父目录须存在。
